@@ -1,0 +1,14 @@
+{"initial": 1, "level": 25, "outputs": [1, 2]}
+{"time": 0, "presence": {"1": true, "2": false}}
+{"time": 1, "presence": {"1": false, "2": true}}
+{"time": 2, "presence": {"1": false, "2": true}}
+{"time": 3, "presence": {"1": false, "2": true}}
+{"time": 4, "presence": {"1": false, "2": true}}
+{"time": 5, "presence": {"1": false, "2": true}}
+{"time": 6, "presence": {"1": false, "2": true}}
+{"time": 7, "presence": {"1": false, "2": true}}
+{"time": 8, "presence": {"1": false, "2": true}}
+{"time": 9, "presence": {"1": false, "2": true}}
+{"time": 10, "presence": {"1": false, "2": true}}
+{"time": 11, "presence": {"1": false, "2": true}}
+{"time": 12, "presence": {"1": false, "2": true}}
